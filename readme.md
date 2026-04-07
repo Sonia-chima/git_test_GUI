@@ -1,1 +1,4 @@
 #Testing Git through a GUI
+- Commit 1
+- Commit 2
+- commit 3
